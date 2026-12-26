@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://wilhelm-trojan.github.io/ZENSTEIN-Apps/">
+  <a href="https://zenstein.de/">
     <img src="https://raw.githubusercontent.com/Wilhelm-Trojan/ZENSTEIN-Apps/main/assets/brand/logo-wt.png" width="100" alt="ZENSTEIN — Wilhelm Trojan WT monogram">
   </a>
 </p>
@@ -10,7 +10,7 @@
 <p align="center">Based in Germany 🇩🇪</p>
 
 <p align="center">
-  <a href="https://wilhelm-trojan.github.io/ZENSTEIN-Apps/"><strong>Explore ZENSTEIN Apps</strong></a>
+  <a href="https://zenstein.de/"><strong>Explore ZENSTEIN Apps</strong></a>
   ·
   <a href="https://github.com/Wilhelm-Trojan/ZENSTEIN-Apps/releases">Download releases</a>
 </p>
@@ -35,7 +35,7 @@ A growing collection of independent Android applications, available through my m
 | <img src="https://raw.githubusercontent.com/Wilhelm-Trojan/ZENSTEIN-Apps/main/assets/brand/rhythm.png" width="40" alt=""> **Rhythm** | Work time and activity tracking. | [v1.0](https://github.com/Wilhelm-Trojan/ZENSTEIN-Apps/releases/tag/rhythm-v1.0) |
 | <img src="https://raw.githubusercontent.com/Wilhelm-Trojan/ZENSTEIN-Apps/main/assets/brand/shtil.png" width="40" alt=""> **Shtil** | Meditation and breathing with your own voice and sounds. | [v1.3](https://github.com/Wilhelm-Trojan/ZENSTEIN-Apps/releases/tag/Shtil-1.3) |
 
-[Visit the app center](https://wilhelm-trojan.github.io/ZENSTEIN-Apps/) · [View the project repository](https://github.com/Wilhelm-Trojan/ZENSTEIN-Apps)
+[Visit the app center](https://zenstein.de/) · [View the project repository](https://github.com/Wilhelm-Trojan/ZENSTEIN-Apps)
 
 ## What I am working on
 
