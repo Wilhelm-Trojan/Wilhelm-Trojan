@@ -1,6 +1,6 @@
 <p align="center">
-  <a href="https://wlhlmtrn.github.io/ZENSTEIN-Apps/">
-    <img src="https://raw.githubusercontent.com/Wlhlmtrn/ZENSTEIN-Apps/main/assets/brand/logo-wt.png" width="100" alt="ZENSTEIN — Wilhelm Trojan WT monogram">
+  <a href="https://wilhelm-trojan.github.io/ZENSTEIN-Apps/">
+    <img src="https://raw.githubusercontent.com/Wilhelm-Trojan/ZENSTEIN-Apps/main/assets/brand/logo-wt.png" width="100" alt="ZENSTEIN — Wilhelm Trojan WT monogram">
   </a>
 </p>
 
@@ -10,9 +10,9 @@
 <p align="center">Based in Germany 🇩🇪</p>
 
 <p align="center">
-  <a href="https://wlhlmtrn.github.io/ZENSTEIN-Apps/"><strong>Explore ZENSTEIN Apps</strong></a>
+  <a href="https://wilhelm-trojan.github.io/ZENSTEIN-Apps/"><strong>Explore ZENSTEIN Apps</strong></a>
   ·
-  <a href="https://github.com/Wlhlmtrn/ZENSTEIN-Apps/releases">Download releases</a>
+  <a href="https://github.com/Wilhelm-Trojan/ZENSTEIN-Apps/releases">Download releases</a>
 </p>
 
 ---
@@ -29,12 +29,12 @@ A growing collection of independent Android applications, available through my m
 
 | Application | What it does | Release |
 | :--- | :--- | :--- |
-| <img src="https://raw.githubusercontent.com/Wlhlmtrn/ZENSTEIN-Apps/main/assets/brand/print.png" width="40" alt=""> **Pocket Print** | Bluetooth thermal printing for photos, text, labels and QR codes. | [Preview](https://github.com/Wlhlmtrn/ZENSTEIN-Apps/releases/tag/pocket-print-v2.1) |
-| <img src="https://raw.githubusercontent.com/Wlhlmtrn/ZENSTEIN-Apps/main/assets/brand/deutsch.png" width="40" alt=""> **Deutsch Trainer** | German vocabulary, grammar and everyday language practice. | [v1.0](https://github.com/Wlhlmtrn/ZENSTEIN-Apps/releases/tag/deutsch-trainer-v1.0) |
-| <img src="https://raw.githubusercontent.com/Wlhlmtrn/ZENSTEIN-Apps/main/assets/brand/kitchen.png" width="40" alt=""> **Country Kitchen** | Recipes, cooking timers, ingredient search and shopping lists. | [v1.0](https://github.com/Wlhlmtrn/ZENSTEIN-Apps/releases/tag/country-kitchen-v1.0) |
-| <img src="https://raw.githubusercontent.com/Wlhlmtrn/ZENSTEIN-Apps/main/assets/brand/rhythm.png" width="40" alt=""> **Rhythm** | Work time and activity tracking. | [v1.0](https://github.com/Wlhlmtrn/ZENSTEIN-Apps/releases/tag/rhythm-v1.0) |
+| <img src="https://raw.githubusercontent.com/Wilhelm-Trojan/ZENSTEIN-Apps/main/assets/brand/print.png" width="40" alt=""> **Pocket Print** | Bluetooth thermal printing for photos, text, labels and QR codes. | [Preview](https://github.com/Wilhelm-Trojan/ZENSTEIN-Apps/releases/tag/pocket-print-v2.1) |
+| <img src="https://raw.githubusercontent.com/Wilhelm-Trojan/ZENSTEIN-Apps/main/assets/brand/deutsch.png" width="40" alt=""> **Deutsch Trainer** | German vocabulary, grammar and everyday language practice. | [v1.0](https://github.com/Wilhelm-Trojan/ZENSTEIN-Apps/releases/tag/deutsch-trainer-v1.0) |
+| <img src="https://raw.githubusercontent.com/Wilhelm-Trojan/ZENSTEIN-Apps/main/assets/brand/kitchen.png" width="40" alt=""> **Country Kitchen** | Recipes, cooking timers, ingredient search and shopping lists. | [v1.0](https://github.com/Wilhelm-Trojan/ZENSTEIN-Apps/releases/tag/country-kitchen-v1.0) |
+| <img src="https://raw.githubusercontent.com/Wilhelm-Trojan/ZENSTEIN-Apps/main/assets/brand/rhythm.png" width="40" alt=""> **Rhythm** | Work time and activity tracking. | [v1.0](https://github.com/Wilhelm-Trojan/ZENSTEIN-Apps/releases/tag/rhythm-v1.0) |
 
-[Visit the app center](https://wlhlmtrn.github.io/ZENSTEIN-Apps/) · [View the project repository](https://github.com/Wlhlmtrn/ZENSTEIN-Apps)
+[Visit the app center](https://wilhelm-trojan.github.io/ZENSTEIN-Apps/) · [View the project repository](https://github.com/Wilhelm-Trojan/ZENSTEIN-Apps)
 
 ## What I am working on
 
