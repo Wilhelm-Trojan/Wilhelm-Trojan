@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://wlhlmtrn.github.io/ZENSTEIN-Apps/">
-    <img src="https://raw.githubusercontent.com/Wlhlmtrn/ZENSTEIN-Apps/main/assets/brand/logo.png" width="100" alt="ZENSTEIN logo">
+    <img src="https://raw.githubusercontent.com/Wlhlmtrn/ZENSTEIN-Apps/main/assets/brand/logo-wt.png" width="100" alt="ZENSTEIN — Wilhelm Trojan WT monogram">
   </a>
 </p>
 
