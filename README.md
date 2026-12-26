@@ -6,7 +6,7 @@
 
 <h1 align="center">Wilhelm Trojan</h1>
 <p align="center"><strong>Independent Creator · ZENSTEIN</strong></p>
-<p align="center">AI-assisted software development · Android apps · Automation · Data analytics</p>
+<p align="center">Software development · Android apps · Automation · Data analytics</p>
 <p align="center">Based in Germany 🇩🇪</p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 
 ## About me
 
-I create practical software for everyday life, learning and productivity. Under the ZENSTEIN name, I bring ideas to life through AI-assisted development, iterative testing and continuous learning.
+I create practical software for everyday life, learning and productivity. Under the ZENSTEIN name, I bring ideas to life through hands-on development, iterative testing and continuous learning.
 
 My interests include Android applications, process automation, artificial intelligence and data-driven solutions.
 
