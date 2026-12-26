@@ -19,7 +19,7 @@
 
 ## About me
 
-I create practical software for everyday life, learning and productivity. Under the ZENSTEIN name, I bring ideas to life through hands-on development, iterative testing and continuous learning.
+I create practical software for everyday life, learning and productivity. Under the ZENSTEIN name, I bring ideas to life through iterative development, testing and continuous learning.
 
 My interests include Android applications, process automation, artificial intelligence and data-driven solutions.
 
